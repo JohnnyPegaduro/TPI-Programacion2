@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<project name="TPI_Empleado_Legajo" default="default" basedir=".">
+  <description>Builds, tests, and runs the project TPI_Empleado_Legajo.</description>
+  <import file="nbproject/build-impl.xml"/>
+</project>

@@ -1,0 +1,27 @@
+﻿@startuml
+skinparam classAttributeIconSize 0
+package entities {
+  class Empleado {
+    - id : Long
+    - eliminado : boolean
+    - nombre : String
+    - apellido : String
+    - dni : String
+    - email : String
+    - fechaIngreso : java.time.LocalDate
+    - area : String
+    - legajo : Legajo
+  }
+  class Legajo {
+    - id : Long
+    - eliminado : boolean
+    - nroLegajo : String
+    - categoria : String
+    - estado : Estado
+    - fechaAlta : java.time.LocalDate
+    - observaciones : String
+  }
+  enum Estado { ACTIVO; INACTIVO }
+  Empleado --> "1" Legajo : 1..1
+}
+@enduml
